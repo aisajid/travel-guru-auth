@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+  --color-inputBG: rgba(255, 255, 255, 0.5);
+  --color-inputBG2: rgba(242, 242, 242, 1);
+  --color-inputBB: #C5C5C5;
+  --color-brandBTN: rgba(249, 165, 26, 1);
+  --color-cardLinearBottom: rgba(0, 0, 0, 1);
+  --color-homeBG: rgba(0, 0, 0, 0.5);
+  --color-cardLinearTop: rgba(0, 0, 0, 0);
+  --color-label: rgba(129, 129, 129, 1);
+  --color-border: rgba(171, 171, 171, 0.4);
+  --color-cardDescription: rgba(106, 106, 106, 1);
+}
+
+.font-header{
+     font-family: "Bebas Neue", sans-serif;
+}
+
+.font-description{
+    font-family: "Montserrat", sans-serif;
+}

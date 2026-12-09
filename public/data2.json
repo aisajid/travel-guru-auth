@@ -1,0 +1,59 @@
+[
+    {
+        "id": 1,
+        "image": "https://i.ibb.co.com/zHNvfcg6/Rectangle-27.png",
+        "title": "Light bright airy stylish apt & safe peaceful stay",
+        "guests": 4,
+        "bedrooms": 2,
+        "beds": 2,
+        "bathrooms": 2,
+        "amenities": [
+            "WiFi",
+            "Air Conditioning",
+            "Kitchen"
+        ],
+        "cancellation": "Cancellation flexibility available",
+        "rating": 4.9,
+        "reviews": 20,
+        "price_per_night": 34,
+        "total": "$167"
+    },
+    {
+        "id": 2,
+        "image": "https://i.ibb.co.com/Q3KchHnf/Rectangle-26.png",
+        "title": "Apartment in Lost Panorama",
+        "guests": 4,
+        "bedrooms": 2,
+        "beds": 2,
+        "bathrooms": 2,
+        "amenities": [
+            "WiFi",
+            "Air Conditioning",
+            "Kitchen"
+        ],
+        "cancellation": "Cancellation flexibility available",
+        "rating": 4.8,
+        "reviews": 10,
+        "price_per_night": 52,
+        "total": "$167"
+    },
+    {
+        "id": 3,
+        "image": "https://i.ibb.co.com/Q3KchHnf/Rectangle-26.png",
+        "title": "AR Lounge & Pool (r&r + b&b)",
+        "guests": 4,
+        "bedrooms": 2,
+        "beds": 2,
+        "bathrooms": 2,
+        "amenities": [
+            "WiFi",
+            "Air Conditioning",
+            "Kitchen"
+        ],
+        "cancellation": "Cancellation flexibility available",
+        "rating": 4.9,
+        "reviews": 25,
+        "price_per_night": 44,
+        "total": "$167"
+    }
+]
